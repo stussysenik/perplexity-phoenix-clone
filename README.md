@@ -19,7 +19,7 @@ Perplexity-style search UI built with Phoenix LiveView. The MVP uses mock provid
 mix setup
 mix phx.server
 ```
-Open `http://localhost:4000`.
+Open [http://localhost:4000](http://localhost:4000).
 
 ## Verify
 ```bash
