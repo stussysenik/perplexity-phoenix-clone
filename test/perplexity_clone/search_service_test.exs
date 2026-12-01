@@ -4,7 +4,9 @@ defmodule PerplexityClone.SearchServiceTest do
   alias PerplexityClone.SearchService
 
   test "search returns sources for query" do
-    assert {:ok, %{sources: sources, answer_chunks: chunks}} = SearchService.search("what is elixir")
+    assert {:ok, %{sources: sources, answer_chunks: chunks}} =
+             SearchService.search("what is elixir")
+
     assert length(sources) >= 2
     assert Enum.all?(sources, &(&1.id && &1.title && &1.url && &1.snippet))
     assert length(chunks) >= 2

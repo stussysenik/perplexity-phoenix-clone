@@ -9,19 +9,22 @@ defmodule PerplexityClone.Search.Mock do
         id: "1",
         title: "Elixir Programming Language",
         url: "https://elixir-lang.org",
-        snippet: "Elixir is a dynamic, functional language for building scalable and maintainable applications."
+        snippet:
+          "Elixir is a dynamic, functional language for building scalable and maintainable applications."
       },
       %{
         id: "2",
         title: "Phoenix Framework Overview",
         url: "https://www.phoenixframework.org",
-        snippet: "Phoenix is a web framework for Elixir that delivers high developer productivity and application performance."
+        snippet:
+          "Phoenix is a web framework for Elixir that delivers high developer productivity and application performance."
       },
       %{
         id: "3",
         title: "LiveView Documentation",
         url: "https://hexdocs.pm/phoenix_live_view",
-        snippet: "Phoenix LiveView enables rich, real-time user experiences with server-rendered HTML."
+        snippet:
+          "Phoenix LiveView enables rich, real-time user experiences with server-rendered HTML."
       }
     ]
 
