@@ -1,0 +1,5 @@
+{
+  "version": "1.0.0",
+  "project": "perplexity-phoenix-clone",
+  "description": "Perplexity-style Phoenix LiveView clone with mock streaming answers"
+}

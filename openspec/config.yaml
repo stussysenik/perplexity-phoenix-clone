@@ -1,0 +1,7 @@
+schema: spec-driven
+
+context: |
+  Tech stack: Elixir 1.18, Phoenix 1.8, LiveView, esbuild/tailwind, no Ecto for MVP.
+  Product: Perplexity-style search clone with mock streaming answers and citations.
+  Workflow: OpenSpec + obra/superpowers docs, small atomic git commits, TDD where practical.
+  Constraints: no external API keys required for default run; adapters behind behaviours.
